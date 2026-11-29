@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Template Engine EJS App
 
 A server-rendered product CRUD application built with Express, EJS, and MongoDB using Mongoose.
@@ -59,3 +60,6 @@ A server-rendered product CRUD application built with Express, EJS, and MongoDB 
 | `GET` | `/delete-product/:id` | Delete a product |
 
 Products have a required `name`, `category`, and `price`; `description` is optional.
+=======
+# template-engine-ejs-app
+>>>>>>> 14faf3f98cf4e38cd4d0aab928793b759c8e450f
